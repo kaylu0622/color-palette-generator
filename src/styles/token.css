@@ -1,0 +1,124 @@
+@font-face {
+  font-family: "funnel-sans";
+  src: url("../assets/fonts/funnel-sans/funnel-sans-variable.ttf")
+    format("truetype");
+  font-weight: 300 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "funnel-display";
+  src: url("../assets/fonts/funnel-display/funnel-display-variable.ttf")
+    format("truetype");
+  font-weight: 300 800;
+  font-display: swap;
+}
+
+:root {
+  /* Primitives: neutral */
+  --neutral-0: hsl(0 0% 100%);
+  --neutral-50: hsl(90 12% 97%);
+  --neutral-75: hsl(120 6% 94%);
+  --neutral-100: hsl(120 9% 93%);
+  --neutral-200: hsl(120 6% 87%);
+  --neutral-400: hsl(212 8% 61%);
+  --neutral-500: hsl(212 7% 51%);
+  --neutral-550: hsl(213 7% 49%);
+  --neutral-600: hsl(212 8% 36%);
+  --neutral-750: hsl(218 10% 22%);
+  --neutral-800: hsl(216 11% 18%);
+  --neutral-850: hsl(218 11% 15%);
+  --neutral-900: hsl(213 14% 12%);
+  --neutral-950: hsl(216 10% 10%);
+
+  /* Primitives: violet and green */
+  --violet-300: hsl(264 76% 76%);
+  --violet-600: hsl(264 65% 48%);
+  --green-400: hsl(138 37% 52%);
+  --green-700: hsl(141 61% 30%);
+
+  /* Transparent */
+  --neutral-alpha-10: hsl(213 14% 12% / 0.102);
+  --neutral-alpha-13: hsl(213 14% 12% / 0.129);
+  --neutral-alpha-14: hsl(213 14% 12% / 0.14);
+  --neutral-alpha-15: hsl(213 14% 12% / 0.15);
+  --black-alpha-45: hsl(0 0% 0% / 0.451);
+  --black-alpha-50: hsl(0 0% 0% / 0.502);
+  --neutral-light-alpha-18: hsl(120 6% 94% / 0.18);
+  --white-alpha-15: hsl(0 0% 100% / 0.15);
+
+  /* Theme tokens */
+  --color-background: var(--neutral-50);
+  --color-surface: var(--neutral-0);
+  --color-surface-alt: var(--neutral-100);
+  --color-text: var(--neutral-900);
+  --color-text-muted: var(--neutral-600);
+  --color-divider: var(--neutral-200);
+  --color-border: var(--neutral-500);
+  --color-focus: var(--violet-600);
+  --color-pending: var(--green-700);
+  --color-on-swatch-light: var(--neutral-0);
+  --color-on-swatch-dark: var(--neutral-900);
+  --color-on-swatch-light-hover: var(--white-alpha-15);
+  --color-on-swatch-dark-hover: var(--neutral-alpha-15);
+  --color-swatch-edge: var(--neutral-alpha-14);
+  --color-shadow-md: var(--neutral-alpha-10);
+  --color-shadow-lg: var(--neutral-alpha-13);
+
+  /* font-family */
+  --font-sans: "funnel-sans", system-ui, sans-serif;
+  --font-display: "funnel-display", system-ui, sans-serif;
+
+  /* font-size */
+  --font-size-preset-1: clamp(1.75rem, 1.44rem + 1.31vw, 2.75rem);
+  --font-size-preset-2: clamp(1.5rem, 1.32rem + 0.75vw, 2rem);
+  --font-size-preset-3: clamp(1.5rem, 1.41rem + 0.38vw, 1.75rem);
+  --font-size-preset-4: 1.75rem;
+  --font-size-preset-5: 1.375rem;
+  --font-size-preset-6: 1.1875rem;
+  --font-size-preset-7: 1rem;
+  --font-size-preset-8: 0.875rem;
+  --font-size-preset-9: 0.8125rem;
+
+  /* font-weight */
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* spacing */
+  --spacing-050: 0.25rem;
+  --spacing-100: 0.5rem;
+  --spacing-150: 0.75rem;
+  --spacing-200: 1rem;
+  --spacing-250: 1.25rem;
+  --spacing-300: 1.5rem;
+  --spacing-400: 2rem;
+  --spacing-500: 2.5rem;
+  --spacing-600: 3rem;
+  --spacing-800: 4rem;
+  --spacing-1000: 5rem;
+
+  /* radius */
+  --corner-radius-8: 0.5rem;
+  --corner-radius-12: 0.75rem;
+  --corner-radius-16: 1rem;
+  --corner-radius-20: 1.25rem;
+  --corner-radius-full: 9999px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: var(--neutral-950);
+    --color-surface: var(--neutral-850);
+    --color-surface-alt: var(--neutral-800);
+    --color-text: var(--neutral-75);
+    --color-text-muted: var(--neutral-400);
+    --color-divider: var(--neutral-750);
+    --color-border: var(--neutral-550);
+    --color-focus: var(--violet-300);
+    --color-pending: var(--green-400);
+    --color-swatch-edge: var(--neutral-light-alpha-18);
+    --color-shadow-md: var(--black-alpha-45);
+    --color-shadow-lg: var(--black-alpha-50);
+  }
+}
