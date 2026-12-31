@@ -110,6 +110,7 @@
   --shadow-lg: 0 10px 24px -2px var(--color-shadow-lg);
 
   /* grid-width */
+  --content-max-width: 94rem;
   --pg-margin: var(--spacing-150);
   --pg-gutter: var(--spacing-100);
 }
@@ -135,15 +136,12 @@
   :root {
     /* grid-width */
     --pg-margin: var(--spacing-400);
-    --pg-gutter: var(--spacing-150);
   }
 }
 
 @media (min-width: 64rem) {
   :root {
     /* grid-width */
-    --content-max-width: 94rem;
     --pg-margin: var(--spacing-600);
-    --pg-gutter: var(--spacing-150);
   }
 }
