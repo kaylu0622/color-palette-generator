@@ -136,6 +136,7 @@
   :root {
     /* grid-width */
     --pg-margin: var(--spacing-400);
+    --pg-gutter: var(--spacing-100);
   }
 }
 
