@@ -104,6 +104,15 @@
   --corner-radius-16: 1rem;
   --corner-radius-20: 1.25rem;
   --corner-radius-full: 9999px;
+
+  /* shadow */
+  --shadow-md: 0 3px 8px 0 var(--color-shadow-md);
+  --shadow-lg: 0 10px 24px -2px var(--color-shadow-lg);
+
+  /* grid-width */
+  --content-max-width: 94rem;
+  --pg-margin: var(--spacing-600);
+  --pg-gutter: var(--spacing-150);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -120,5 +129,21 @@
     --color-swatch-edge: var(--neutral-light-alpha-18);
     --color-shadow-md: var(--black-alpha-45);
     --color-shadow-lg: var(--black-alpha-50);
+  }
+}
+
+@media (min-width: 48rem) {
+  :root {
+    /* grid-width */
+    --pg-margin: var(--spacing-400);
+    --pg-gutter: var(--spacing-150);
+  }
+}
+
+@media (min-width: 23rem) {
+  :root {
+    /* grid-width */
+    --pg-margin: var(--spacing-150);
+    --pg-gutter: var(--spacing-100);
   }
 }
