@@ -699,7 +699,6 @@
           class="palette-button"
           type="button"
           role="radio"
-          arihiadden="true"
           aria-checked="false"
           data-mode="random"
         >
@@ -752,10 +751,9 @@
         </button>
 
         <button
-          class="paleete-button"
+          class="palette-button"
           type="button"
           role="radio"
-          arihiadden="true"
           aria-checked="false"
           data-mode="monochrome"
         >
@@ -808,11 +806,10 @@
         </button>
 
         <button
-          class="paleete-button"
+          class="palette-button"
           type="button"
+          aria-checked="true"
           role="radio"
-          aria-hidden="true"
-          aria-checked="false"
           data-mode="analogous"
         >
           <svg
@@ -823,8 +820,6 @@
             viewBox="0 0 32 32"
             class="mode-icon"
             aria-hidden="true"
-            role="radio"
-            aria-checked="true"
           >
             <path
               stroke="#7a828b"
@@ -866,10 +861,9 @@
         </button>
 
         <button
-          class="paleete-button"
+          class="palette-button"
           type="button"
           role="radio"
-          aria-hidden="true"
           aria-checked="false"
           data-mode="complementary"
         >
@@ -881,8 +875,6 @@
             viewBox="0 0 32 32"
             class="mode-icon"
             aria-hidden="true"
-            role="radio"
-            aria-checked="false"
           >
             <path
               stroke="#7a828b"
@@ -924,10 +916,9 @@
         </button>
 
         <button
-          class="paleete-button"
+          class="palette-button"
           type="button"
           role="radio"
-          aria-hidden="true"
           aria-checked="false"
           data-mode="triadic"
         >
@@ -939,8 +930,6 @@
             viewBox="0 0 32 32"
             class="mode-icon"
             aria-hidden="true"
-            role="radio"
-            aria-checked="false"
           >
             <path
               stroke="#7a828b"
@@ -988,7 +977,7 @@
       colour and its opposite, for strong contrast Triadic A bold mix built from
       three far‑apart colours -->
       <div class="palette-description">
-        <p class="palette-type-title">Press Generate to use it</p>
+        <p class="palette-type-title" hidden>Press Generate to use it</p>
         <p class="palette-type-text">Calm colours that sit side by side</p>
       </div>
       <button class="generate-button" type="button">
@@ -1012,7 +1001,7 @@
             <path d="M15 2.5v3.333h-3.333M5 17.5v-3.333h3.333" />
           </g>
         </svg>
-        <span>Generate</span><kbd>Space</kbd>
+        <span>Generate</span><kbd aria-hidden="true">Space</kbd>
       </button>
     </footer>
 
@@ -1023,83 +1012,83 @@
 
     <!-- Caption beside the modes: the selected mode's description, or the hovered mode's name and description -->
     <!-- Dynamic: shown after a new mode is picked, until the next Generate -->
-    Press Generate to use it
+    <!-- Press Generate to use it -->
 
     <!-- Phones: the Palette type button. Its small label reads "Palette type", then "Tap Generate" after a new mode is picked -->
-    Palette type Tap Generate
+    <!-- Palette type Tap Generate -->
     <!-- Dynamic: the selected mode's name, e.g. "Analogous" -->
 
-    Generate
+    <!-- Generate -->
     <!-- Keyboard hint beside Generate (not shown on phones) -->
-    Space
+    <!-- Space -->
 
     <!-- Toast messages -->
 
-    Copied [#B6363F] Couldn't copy [#B6363F]. Try again. All five colours are
-    locked. Unlock one to get new colours.
+    <!-- Copied [#B6363F] Couldn't copy [#B6363F]. Try again. All five colours are
+    locked. Unlock one to get new colours. -->
 
     <!-- Copy palette messages -->
-    Copied as CSS variables Copied as hex codes Copied a link to this palette
-    Couldn't copy the palette. Try again.
+    <!-- Copied as CSS variables Copied as hex codes Copied a link to this palette
+    Couldn't copy the palette. Try again. -->
 
     <!-- Tooltips: mouse and keyboard focus only. Show Ctrl in place of ⌘ off a Mac -->
-
-    Undo ⌘Z Redo ⇧⌘Z Dark preview Copy palette
+    <!-- 
+    Undo ⌘Z Redo ⇧⌘Z Dark preview Copy palette -->
 
     <!-- Copy palette menu -->
 
-    Copy all five colours as CSS variables
+    <!-- Copy all five colours as CSS variables -->
     <!-- Dynamic: preview of the first variable, e.g. "--color-1: #EEE8DF;" -->
 
-    Hex codes
+    <!-- Hex codes -->
     <!-- Dynamic: preview of the codes, e.g. "#EEE8DF, #D8A38C, #B6363F…" (phones show all five) -->
 
-    A link to this palette Opens these exact colours
+    <!-- A link to this palette Opens these exact colours -->
 
     <!-- Preview: the Fellside sample page, colored by the current palette -->
 
     <!-- Nav -->
     <!-- Fellside mark: assets/images/logo-fellside.svg -->
-    Fellside Routes Maps Journal Get the app
+    <!-- Fellside Routes Maps Journal Get the app -->
 
     <!-- Hero -->
-    Find a walk worth the whole weekend Fellside plans routes that fit your
+    <!-- Find a walk worth the whole weekend Fellside plans routes that fit your
     legs, the weather and the time you've got, with a café or a pub along the
-    way. Plan a walk See the routes
+    way. Plan a walk See the routes -->
     <!-- Landscape: assets/images/illustration-hero.svg -->
 
     <!-- Walks -->
-    Walks near you this weekend See all 240 walks
+    <!-- Walks near you this weekend See all 240 walks -->
 
     <!-- Landscape: assets/images/illustration-brackenfold-edge.svg -->
-    Brackenfold Edge 11.2 km · 4 hours · circular Hilly
+    <!-- Brackenfold Edge 11.2 km · 4 hours · circular Hilly -->
 
     <!-- Landscape: assets/images/illustration-mirefoot-water.svg -->
-    Mirefoot Water 6.5 km · 2 hours · circular Easy
+    <!-- Mirefoot Water 6.5 km · 2 hours · circular Easy -->
 
     <!-- Landscape: assets/images/illustration-hazel-clough.svg -->
-    Hazel Clough 8.4 km · 3 hours · there and back Shady in summer
+    <!-- Hazel Clough 8.4 km · 3 hours · there and back Shady in summer -->
 
     <!-- Footer -->
-    Your next walk starts at the front door Plan a walk Fellside Walks planned
+    <!-- Your next walk starts at the front door Plan a walk Fellside Walks planned
     around your legs, the weather and the pub. Walks Near you Circular Family
     days out Company About us Journal Careers Help Walking safely Contact Get
     the app © 2026 Fellside · Privacy · Terms
 
-    <!-- Screen reader announcements: read out politely, never shown on screen -->
+    Screen reader announcements: read out politely, never shown on screen -->
 
     <!-- After Generate. When some colors are locked, add " [2] locked." -->
-    New colours: [#EEE8DF, #D8A38C, #B6363F, #87294D, #551B45].
+    <!-- New colours: [#EEE8DF, #D8A38C, #B6363F, #87294D, #551B45]. -->
 
     <!-- After picking a mode -->
-    [Complementary] picked. Generate to use it.
+    <!-- [Complementary] picked. Generate to use it. -->
 
     <!-- The sample page, read as one sentence. Dark preview adds ", set dark" -->
-    A sample web page in your colours: [#EEE8DF] for the page, [#551B45] for
+    <!-- A sample web page in your colours: [#EEE8DF] for the page, [#551B45] for
     text, [#D8A38C] for cards, [#B6363F] for buttons and [#87294D] for the
-    footer.
+    footer. -->
 
     <!-- After Undo and Redo -->
-    Undone. Redone.
+    <!-- Undone. Redone. -->
   </body>
 </html>
