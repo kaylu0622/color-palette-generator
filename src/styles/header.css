@@ -1,7 +1,6 @@
 .site-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
 }
 
 .view-tabs {
@@ -26,20 +25,21 @@
 }
 
 .view-tab[aria-selected="true"],
-.copy-button:hover {
+.copy-button[aria-expanded="true"] {
   border-color: var(--color-text-muted);
   background-color: var(--color-surface-alt);
 }
 
 .view-tab span {
   font-family: inherit;
-  font-size: var(font-size-preset-8);
+  font-size: var(--font-size-preset-8);
   font-weight: var(--font-weight-bold);
   line-height: 1.45;
 }
 
 .header-buttons {
   display: inline-flex;
+  justify-self: end;
 }
 
 .undo-redo-button {
@@ -50,8 +50,23 @@
 
 .undo-button,
 .redo-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
   width: 2.5rem;
   height: 2.5rem;
+  border-radius: var(--corner-radius-full);
+}
+
+.undo-button:disabled,
+.redo-button:disabled {
+  opacity: 0.4;
+}
+
+.undo-button:hover:not(:disabled),
+.redo-button:hover:not(:disabled),
+.copy-button:hover {
+  background-color: var(--color-surface-alt);
 }
 
 .copy-button span {
